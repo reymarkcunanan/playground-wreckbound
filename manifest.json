@@ -1,0 +1,237 @@
+{
+  "version": 1,
+  "basePath": "wreckbound/",
+  "models": [
+    {
+      "id": "industrial-building-h",
+      "file": "industrial-building-h.glb",
+      "role": "warehouse",
+      "material": "metal",
+      "suggestedHeight": 5,
+      "source": "kenney_city-kit-industrial_2.0.zip"
+    },
+    {
+      "id": "industrial-building-i",
+      "file": "industrial-building-i.glb",
+      "role": "warehouse",
+      "material": "metal",
+      "suggestedHeight": 5,
+      "source": "kenney_city-kit-industrial_2.0.zip"
+    },
+    {
+      "id": "industrial-building-m",
+      "file": "industrial-building-m.glb",
+      "role": "factory",
+      "material": "concrete",
+      "suggestedHeight": 7,
+      "source": "kenney_city-kit-industrial_2.0.zip"
+    },
+    {
+      "id": "industrial-shipping-container-a",
+      "file": "industrial-shipping-container-a.glb",
+      "role": "container",
+      "material": "metal",
+      "suggestedHeight": 2.6,
+      "source": "kenney_city-kit-industrial_2.0.zip"
+    },
+    {
+      "id": "industrial-shipping-container-b",
+      "file": "industrial-shipping-container-b.glb",
+      "role": "container",
+      "material": "metal",
+      "suggestedHeight": 2.6,
+      "source": "kenney_city-kit-industrial_2.0.zip"
+    },
+    {
+      "id": "industrial-water-tower",
+      "file": "industrial-water-tower.glb",
+      "role": "tower",
+      "material": "metal",
+      "suggestedHeight": 6,
+      "source": "kenney_city-kit-industrial_2.0.zip"
+    },
+    {
+      "id": "industrial-detail-tank-large",
+      "file": "industrial-detail-tank-large.glb",
+      "role": "tank",
+      "material": "metal",
+      "suggestedHeight": 2.5,
+      "source": "kenney_city-kit-industrial_2.0.zip"
+    },
+    {
+      "id": "factory-box-large",
+      "file": "factory-box-large.glb",
+      "role": "crate",
+      "material": "wood",
+      "suggestedHeight": 1,
+      "source": "kenney_factory-kit_3.0.zip"
+    },
+    {
+      "id": "factory-catwalk-straight",
+      "file": "factory-catwalk-straight.glb",
+      "role": "catwalk",
+      "material": "metal",
+      "suggestedHeight": 1,
+      "source": "kenney_factory-kit_3.0.zip"
+    },
+    {
+      "id": "factory-catwalk-stairs",
+      "file": "factory-catwalk-stairs.glb",
+      "role": "stairs",
+      "material": "metal",
+      "suggestedHeight": 2,
+      "source": "kenney_factory-kit_3.0.zip"
+    },
+    {
+      "id": "factory-conveyor-long",
+      "file": "factory-conveyor-long.glb",
+      "role": "conveyor",
+      "material": "metal",
+      "suggestedHeight": 0.9,
+      "source": "kenney_factory-kit_3.0.zip"
+    },
+    {
+      "id": "factory-crane",
+      "file": "factory-crane.glb",
+      "role": "crane",
+      "material": "metal",
+      "suggestedHeight": 5,
+      "source": "kenney_factory-kit_3.0.zip"
+    },
+    {
+      "id": "factory-hopper-high-square",
+      "file": "factory-hopper-high-square.glb",
+      "role": "hopper",
+      "material": "metal",
+      "suggestedHeight": 2.4,
+      "source": "kenney_factory-kit_3.0.zip"
+    },
+    {
+      "id": "factory-machine",
+      "file": "factory-machine.glb",
+      "role": "machine",
+      "material": "metal",
+      "suggestedHeight": 2.2,
+      "source": "kenney_factory-kit_3.0.zip"
+    },
+    {
+      "id": "factory-robot-arm-a",
+      "file": "factory-robot-arm-a.glb",
+      "role": "machine",
+      "material": "metal",
+      "suggestedHeight": 2,
+      "source": "kenney_factory-kit_3.0.zip"
+    },
+    {
+      "id": "factory-pipe-large-long",
+      "file": "factory-pipe-large-long.glb",
+      "role": "pipe",
+      "material": "metal",
+      "suggestedHeight": 1,
+      "source": "kenney_factory-kit_3.0.zip"
+    },
+    {
+      "id": "factory-structure-yellow-tall",
+      "file": "factory-structure-yellow-tall.glb",
+      "role": "support",
+      "material": "metal",
+      "suggestedHeight": 3,
+      "source": "kenney_factory-kit_3.0.zip"
+    },
+    {
+      "id": "factory-top-large",
+      "file": "factory-top-large.glb",
+      "role": "platform",
+      "material": "metal",
+      "suggestedHeight": 0.3,
+      "source": "kenney_factory-kit_3.0.zip"
+    },
+    {
+      "id": "nature-cactus-tall",
+      "file": "nature-cactus-tall.glb",
+      "role": "vegetation",
+      "material": "plant",
+      "suggestedHeight": 1.8,
+      "source": "kenney_nature-kit.zip"
+    },
+    {
+      "id": "nature-tree-default",
+      "file": "nature-tree-default.glb",
+      "role": "tree",
+      "material": "wood",
+      "suggestedHeight": 4,
+      "source": "kenney_nature-kit.zip"
+    },
+    {
+      "id": "nature-tree-palmtall",
+      "file": "nature-tree-palmtall.glb",
+      "role": "tree",
+      "material": "wood",
+      "suggestedHeight": 5,
+      "source": "kenney_nature-kit.zip"
+    },
+    {
+      "id": "nature-plant-bushlarge",
+      "file": "nature-plant-bushlarge.glb",
+      "role": "vegetation",
+      "material": "plant",
+      "suggestedHeight": 0.8,
+      "source": "kenney_nature-kit.zip"
+    },
+    {
+      "id": "nature-rock-largea",
+      "file": "nature-rock-largea.glb",
+      "role": "rock",
+      "material": "stone",
+      "suggestedHeight": 1.5,
+      "source": "kenney_nature-kit.zip"
+    },
+    {
+      "id": "nature-rock-largec",
+      "file": "nature-rock-largec.glb",
+      "role": "rock",
+      "material": "stone",
+      "suggestedHeight": 2,
+      "source": "kenney_nature-kit.zip"
+    },
+    {
+      "id": "nature-rock-talla",
+      "file": "nature-rock-talla.glb",
+      "role": "rock",
+      "material": "stone",
+      "suggestedHeight": 3,
+      "source": "kenney_nature-kit.zip"
+    }
+  ],
+  "materials": {
+    "surface": {
+      "source": "sandy_gravel",
+      "map": "sandy_gravel-albedo.jpg",
+      "normalMap": "sandy_gravel-normal.png",
+      "roughnessMap": "sandy_gravel-roughness.png",
+      "uvRepeatMeters": 3
+    },
+    "rockConcrete": {
+      "source": "gravel_concrete_03",
+      "normalMap": "gravel_concrete_03-normal.png",
+      "map": "gravel_concrete_03-albedo.jpg",
+      "roughnessMap": "gravel_concrete_03-roughness.png",
+      "uvRepeatMeters": 3
+    },
+    "industrialConcrete": {
+      "source": "gravel_embedded_concrete_02",
+      "map": "gravel_embedded_concrete_02-albedo.jpg",
+      "normalMap": "gravel_embedded_concrete_02-normal.png",
+      "roughnessMap": "gravel_embedded_concrete_02-roughness.png",
+      "uvRepeatMeters": 3
+    },
+    "rustyMetal": {
+      "source": "rusty_metal_04",
+      "map": "rusty_metal_04-albedo.jpg",
+      "metalnessMap": "rusty_metal_04-metalness.png",
+      "normalMap": "rusty_metal_04-normal.png",
+      "roughnessMap": "rusty_metal_04-roughness.png",
+      "uvRepeatMeters": 1.5
+    }
+  }
+}
