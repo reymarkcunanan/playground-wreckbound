@@ -1,0 +1,343 @@
+{
+  "version": 1,
+  "basePath": "",
+  "district": "Wreckhaven City",
+  "roadTileSourceWidth": 1,
+  "recommendedRoadTileWidthMeters": 9,
+  "models": [
+    {
+      "id": "city-suburban-building-type-a",
+      "file": "city-suburban-building-type-a.glb",
+      "role": "house",
+      "material": "wood",
+      "source": "kenney_city-kit-suburban_20.zip",
+      "suggestedHeightMeters": 6
+    },
+    {
+      "id": "city-suburban-building-type-f",
+      "file": "city-suburban-building-type-f.glb",
+      "role": "house",
+      "material": "wood",
+      "source": "kenney_city-kit-suburban_20.zip",
+      "suggestedHeightMeters": 7
+    },
+    {
+      "id": "city-suburban-building-type-h",
+      "file": "city-suburban-building-type-h.glb",
+      "role": "house",
+      "material": "wood",
+      "source": "kenney_city-kit-suburban_20.zip",
+      "suggestedHeightMeters": 5
+    },
+    {
+      "id": "city-suburban-building-type-p",
+      "file": "city-suburban-building-type-p.glb",
+      "role": "house",
+      "material": "wood",
+      "source": "kenney_city-kit-suburban_20.zip",
+      "suggestedHeightMeters": 7
+    },
+    {
+      "id": "city-suburban-building-type-s",
+      "file": "city-suburban-building-type-s.glb",
+      "role": "house",
+      "material": "wood",
+      "source": "kenney_city-kit-suburban_20.zip",
+      "suggestedHeightMeters": 7
+    },
+    {
+      "id": "city-suburban-fence-low",
+      "file": "city-suburban-fence-low.glb",
+      "role": "fence",
+      "material": "wood",
+      "source": "kenney_city-kit-suburban_20.zip",
+      "suggestedHeightMeters": 1.1
+    },
+    {
+      "id": "city-suburban-planter",
+      "file": "city-suburban-planter.glb",
+      "role": "streetProp",
+      "material": "concrete",
+      "source": "kenney_city-kit-suburban_20.zip",
+      "suggestedHeightMeters": 0.7
+    },
+    {
+      "id": "city-commercial-building-a",
+      "file": "city-commercial-building-a.glb",
+      "role": "shop",
+      "material": "concrete",
+      "source": "kenney_city-kit-commercial_2.1.zip",
+      "suggestedHeightMeters": 8
+    },
+    {
+      "id": "city-commercial-building-e",
+      "file": "city-commercial-building-e.glb",
+      "role": "shop",
+      "material": "concrete",
+      "source": "kenney_city-kit-commercial_2.1.zip",
+      "suggestedHeightMeters": 7
+    },
+    {
+      "id": "city-commercial-building-k",
+      "file": "city-commercial-building-k.glb",
+      "role": "office",
+      "material": "concrete",
+      "source": "kenney_city-kit-commercial_2.1.zip",
+      "suggestedHeightMeters": 13
+    },
+    {
+      "id": "city-commercial-building-n",
+      "file": "city-commercial-building-n.glb",
+      "role": "office",
+      "material": "concrete",
+      "source": "kenney_city-kit-commercial_2.1.zip",
+      "suggestedHeightMeters": 16
+    },
+    {
+      "id": "city-commercial-building-skyscraper-a",
+      "file": "city-commercial-building-skyscraper-a.glb",
+      "role": "tower",
+      "material": "reinforcedConcrete",
+      "source": "kenney_city-kit-commercial_2.1.zip",
+      "suggestedHeightMeters": 32
+    },
+    {
+      "id": "city-commercial-building-skyscraper-b",
+      "file": "city-commercial-building-skyscraper-b.glb",
+      "role": "tower",
+      "material": "reinforcedConcrete",
+      "source": "kenney_city-kit-commercial_2.1.zip",
+      "suggestedHeightMeters": 40
+    },
+    {
+      "id": "city-vehicle-sedan",
+      "file": "city-vehicle-sedan.glb",
+      "role": "vehicle",
+      "material": "metal",
+      "source": "kenney_car-kit.zip",
+      "suggestedLengthMeters": 4.5,
+      "wheelNodes": [
+        "wheel-front-right",
+        "wheel-back-left",
+        "wheel-back-right",
+        "wheel-front-left"
+      ]
+    },
+    {
+      "id": "city-vehicle-hatchback-sports",
+      "file": "city-vehicle-hatchback-sports.glb",
+      "role": "vehicle",
+      "material": "metal",
+      "source": "kenney_car-kit.zip",
+      "suggestedLengthMeters": 4.1,
+      "wheelNodes": [
+        "wheel-front-right",
+        "wheel-front-left",
+        "wheel-back-right",
+        "wheel-back-left"
+      ]
+    },
+    {
+      "id": "city-vehicle-suv",
+      "file": "city-vehicle-suv.glb",
+      "role": "vehicle",
+      "material": "metal",
+      "source": "kenney_car-kit.zip",
+      "suggestedLengthMeters": 4.8,
+      "wheelNodes": [
+        "wheel-back",
+        "wheel-back-left",
+        "wheel-back-right",
+        "wheel-front-left",
+        "wheel-front-right"
+      ]
+    },
+    {
+      "id": "city-vehicle-taxi",
+      "file": "city-vehicle-taxi.glb",
+      "role": "vehicle",
+      "material": "metal",
+      "source": "kenney_car-kit.zip",
+      "suggestedLengthMeters": 4.5,
+      "wheelNodes": [
+        "wheel-front-right",
+        "wheel-front-left",
+        "wheel-back-left",
+        "wheel-back-right"
+      ]
+    },
+    {
+      "id": "city-vehicle-van",
+      "file": "city-vehicle-van.glb",
+      "role": "vehicle",
+      "material": "metal",
+      "source": "kenney_car-kit.zip",
+      "suggestedLengthMeters": 5,
+      "wheelNodes": [
+        "wheel-front-right",
+        "wheel-front-left",
+        "wheel-back-right",
+        "wheel-back-left"
+      ]
+    },
+    {
+      "id": "city-vehicle-truck",
+      "file": "city-vehicle-truck.glb",
+      "role": "vehicle",
+      "material": "metal",
+      "source": "kenney_car-kit.zip",
+      "suggestedLengthMeters": 7,
+      "wheelNodes": [
+        "wheel-front-right",
+        "wheel-front-left",
+        "wheel-back-right",
+        "wheel-back-left"
+      ]
+    },
+    {
+      "id": "city-vehicle-police",
+      "file": "city-vehicle-police.glb",
+      "role": "vehicle",
+      "material": "metal",
+      "source": "kenney_car-kit.zip",
+      "suggestedLengthMeters": 4.7,
+      "wheelNodes": [
+        "wheel-back-left",
+        "wheel-front-left",
+        "wheel-back-right",
+        "wheel-front-right"
+      ]
+    },
+    {
+      "id": "city-vehicle-firetruck",
+      "file": "city-vehicle-firetruck.glb",
+      "role": "vehicle",
+      "material": "metal",
+      "source": "kenney_car-kit.zip",
+      "suggestedLengthMeters": 8,
+      "wheelNodes": [
+        "wheel-front-right",
+        "wheel-front-left",
+        "wheel-back-right",
+        "wheel-back-left"
+      ]
+    },
+    {
+      "id": "city-vehicle-debris-door",
+      "file": "city-vehicle-debris-door.glb",
+      "role": "debris",
+      "material": "metal",
+      "source": "kenney_car-kit.zip"
+    },
+    {
+      "id": "city-vehicle-debris-bumper",
+      "file": "city-vehicle-debris-bumper.glb",
+      "role": "debris",
+      "material": "metal",
+      "source": "kenney_car-kit.zip"
+    },
+    {
+      "id": "city-vehicle-debris-tire",
+      "file": "city-vehicle-debris-tire.glb",
+      "role": "debris",
+      "material": "rubber",
+      "source": "kenney_car-kit.zip"
+    },
+    {
+      "id": "city-vehicle-debris-plate-a",
+      "file": "city-vehicle-debris-plate-a.glb",
+      "role": "debris",
+      "material": "metal",
+      "source": "kenney_car-kit.zip"
+    },
+    {
+      "id": "city-road-road-straight",
+      "file": "city-road-road-straight.glb",
+      "role": "roadTile",
+      "material": "asphalt",
+      "source": "kenney_city-kit-roads.zip"
+    },
+    {
+      "id": "city-road-road-crossroad",
+      "file": "city-road-road-crossroad.glb",
+      "role": "roadTile",
+      "material": "asphalt",
+      "source": "kenney_city-kit-roads.zip"
+    },
+    {
+      "id": "city-road-road-intersection",
+      "file": "city-road-road-intersection.glb",
+      "role": "roadTile",
+      "material": "asphalt",
+      "source": "kenney_city-kit-roads.zip"
+    },
+    {
+      "id": "city-road-road-bend-sidewalk",
+      "file": "city-road-road-bend-sidewalk.glb",
+      "role": "roadTile",
+      "material": "asphalt",
+      "source": "kenney_city-kit-roads.zip"
+    },
+    {
+      "id": "city-road-road-crossing",
+      "file": "city-road-road-crossing.glb",
+      "role": "roadTile",
+      "material": "asphalt",
+      "source": "kenney_city-kit-roads.zip"
+    },
+    {
+      "id": "city-road-road-square",
+      "file": "city-road-road-square.glb",
+      "role": "roadTile",
+      "material": "asphalt",
+      "source": "kenney_city-kit-roads.zip"
+    },
+    {
+      "id": "city-road-tile-low",
+      "file": "city-road-tile-low.glb",
+      "role": "pavementTile",
+      "material": "concrete",
+      "source": "kenney_city-kit-roads.zip"
+    },
+    {
+      "id": "city-road-traffic-light",
+      "file": "city-road-traffic-light.glb",
+      "role": "trafficLight",
+      "material": "metal",
+      "source": "kenney_city-kit-roads.zip",
+      "suggestedHeightMeters": 3.5
+    },
+    {
+      "id": "city-road-light-curved",
+      "file": "city-road-light-curved.glb",
+      "role": "streetLight",
+      "material": "metal",
+      "source": "kenney_city-kit-roads.zip",
+      "suggestedHeightMeters": 5
+    },
+    {
+      "id": "city-road-dumpster",
+      "file": "city-road-dumpster.glb",
+      "role": "streetProp",
+      "material": "metal",
+      "source": "kenney_city-kit-roads.zip",
+      "suggestedHeightMeters": 1.5
+    },
+    {
+      "id": "city-road-construction-barrier",
+      "file": "city-road-construction-barrier.glb",
+      "role": "streetProp",
+      "material": "metal",
+      "source": "kenney_city-kit-roads.zip",
+      "suggestedHeightMeters": 1
+    },
+    {
+      "id": "city-road-road-sign-stop",
+      "file": "city-road-road-sign-stop.glb",
+      "role": "streetProp",
+      "material": "metal",
+      "source": "kenney_city-kit-roads.zip",
+      "suggestedHeightMeters": 2.4
+    }
+  ]
+}
